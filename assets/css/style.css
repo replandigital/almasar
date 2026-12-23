@@ -223,3 +223,4 @@ em{font-style:normal;color:var(--sky)}
 }
 @media (max-width:640px){.finder{margin-top:-14px;position:relative;z-index:3}.arch{height:900px}.ar-c{bottom:236px}}
 @media (max-width:640px){.finder{transform:none;margin:0;border-radius:24px 24px 0 0}.intro{padding-top:64px}}
+@media (max-width:640px){.hero h1{font-size:clamp(46px,14vw,74px)}.hero h1 em{white-space:nowrap}}
