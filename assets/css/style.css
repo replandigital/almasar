@@ -205,3 +205,20 @@ em{font-style:normal;color:var(--sky)}
 .ar-c small{color:var(--ink2);font-size:12.5px}.ar-c b{font:800 18px/1.4 "Noto Kufi Arabic",sans-serif;color:var(--n)}.ar-c i{font-style:normal;font-weight:700;color:var(--b);font-size:14.5px}
 @media (max-width:1050px){.hero-in{grid-template-columns:1fr}.arch{height:380px;max-width:520px;width:100%;margin:10px auto 0}}
 @media (max-width:640px){.hero{padding-top:104px}.hero-in{padding-bottom:190px;gap:26px}.arch{height:300px;margin:0}.ar-1{inset:0 0 0 40px;border-radius:150px 150px 22px 22px}.ar-2{width:120px;height:120px;bottom:22px}.ar-c{right:12px;bottom:18px;padding:10px 14px}.ar-c b{font-size:16px}.h-b{margin-bottom:24px}.h-b .btn{flex:1;padding:0 14px}}
+
+/* heavier headline, and on phones a full photo hero */
+.hero h1{font-weight:900;font-size:clamp(48px,6.2vw,84px);line-height:1.2}
+@media (max-width:640px){
+  .hero{padding-top:92px;background:#0a2540}.bp,.ar-2,.hero .eb{display:none}
+  .hero-in{display:block;min-height:800px;padding-bottom:0;position:static}
+  .h-main{position:relative;z-index:2;display:flex;flex-direction:column;min-height:800px;padding-bottom:28px;pointer-events:none}.h-main>*{pointer-events:auto}
+  .hero h1{font-size:clamp(54px,15.6vw,78px);line-height:1.16;margin:14px 0 10px}
+  .hero p{font-size:16.5px;max-width:360px;margin:0}
+  .h-b{margin-top:auto;margin-bottom:18px}.h-b .btn{height:54px}
+  .h-stats{border:0;padding:0;justify-content:space-between;max-width:none}
+  .arch{position:absolute;inset:0;height:878px;max-width:none;z-index:0;margin:0}
+  .ar-1{inset:250px 0 0;border-radius:0;box-shadow:none;background-position:42% center}.arch:hover .ar-1{transform:none}
+  .ar-1::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#0a2540 0%,rgba(10,37,64,0) 26%,rgba(10,37,64,0) 52%,rgba(10,37,64,.94) 84%)}
+  .ar-c{right:20px;bottom:212px;padding:12px 18px}.ar-c b{font-size:18px}
+}
+@media (max-width:640px){.finder{margin-top:-14px;position:relative;z-index:3}.arch{height:900px}.ar-c{bottom:236px}}
