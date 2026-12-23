@@ -21,7 +21,7 @@
 </style>
 <link rel="preload" as="image" fetchpriority="high" media="(max-width: 640px)" href="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=800&q=60">
 <link rel="preload" as="image" fetchpriority="high" media="(min-width: 641px)" href="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=1600&q=75">
-<link rel="stylesheet" href="assets/css/style.css?v=1">
+<link rel="stylesheet" href="assets/css/style.css?v=20261223r">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -62,11 +62,19 @@
 
 <main id="top">
   <section class="hero" data-bg="1545324418-cc1a3fa10c00">
+    <svg class="bp" viewBox="0 0 600 700" aria-hidden="true"><path d="M60 700V210L300 60l240 150v490M130 700V255l170-107 170 107v445M130 330h340M130 430h340M130 530h340M130 630h340M215 700V300M300 700V148M385 700V300"/></svg>
     <div class="wrap hero-in">
+      <div class="h-main">
       <span class="eb">شركة المسار الرائدة للتطوير العقاري</span>
       <h1>بيتك القادم<br><em>يبدأ من هنا</em></h1>
       <p>مشاريع سكنية فاخرة للتمليك في جدة والرياض ومكة، بتصاميم عصرية وضمانات تصل إلى 25 سنة وخدمات ما بعد البيع.</p>
+      <div class="h-b"><a href="#projects" class="btn btn-b">شاهد المشاريع <svg class="ic"><use href="#i-arrow"/></svg></a><button class="btn btn-line-w" data-contact>احجز معاينة</button></div>
       <div class="h-stats"><div><b data-count="12">0</b><small>مشروع مُنجز</small></div><div><b data-count="740">0</b><small>وحدة سكنية</small></div><div><b data-count="15">0</b><small>سنة خبرة</small></div></div>
+      </div>
+      <a class="arch" href="#projects" aria-label="المسار جاردنز، أبحر الشمالية، من 1,650,000 ريال">
+        <span class="ar-1" data-bg="1600596542815-ffad4c1539a9"></span><span class="ar-2" data-bg="1600607687939-ce8a6c25118c"></span>
+        <span class="ar-c"><small>أبحر الشمالية، جدة</small><b>المسار جاردنز</b><i>من 1,650,000 ر.س</i></span>
+      </a>
     </div>
     <form class="finder wrap" id="finder" role="search">
       <label><span>حالة العقار</span><select id="fStatus"><option value="">الكل</option><option>متاح</option><option>قيد الإنشاء</option><option>مباع بالكامل</option></select></label>
@@ -155,8 +163,8 @@
 <div class="scrim" id="scrim"></div>
 <aside class="sheet" id="sheet" role="dialog" aria-modal="true" aria-label="تفاصيل"></aside>
 <div class="toast" id="toast" role="status"></div>
-<script src="assets/js/data.js?v=1"></script>
-<script src="assets/js/app.js?v=20261223"></script>
+<script src="assets/js/data.js?v=20261223r"></script>
+<script src="assets/js/app.js?v=20261223r"></script>
 <script>document.querySelectorAll('#drawer,#kzCart,#kzMenu').forEach(d=>{const f=()=>{d.inert=d.getAttribute('aria-hidden')==='true'};f();new MutationObserver(f).observe(d,{attributes:true,attributeFilter:['aria-hidden']})});</script>
 </body>
 </html>

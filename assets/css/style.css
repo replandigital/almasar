@@ -189,3 +189,19 @@ em{font-style:normal;color:var(--sky)}
   .pd-top{flex-direction:column}.days{grid-template-columns:repeat(3,1fr)}.fl-n{width:44px;font-size:11px}.u{font-size:10.5px;height:32px}
   .sheet,.sheet.wide{top:auto;width:100%;height:94dvh;border-radius:20px 20px 0 0;transform:translateY(102%)}.sheet.is-open{transform:none}
 }
+
+/* ---- richer hero ---- */
+.hero{background:linear-gradient(100deg,rgba(10,37,64,.72) 0%,rgba(10,37,64,.9) 48%,#0a2540 100%),var(--img) center/cover var(--n);overflow:clip}
+.bp{position:absolute;left:-40px;bottom:0;height:104%;fill:none;stroke:rgba(90,169,255,.22);stroke-width:1.4;pointer-events:none}
+.hero-in{position:relative;display:grid;grid-template-columns:1.12fr .88fr;gap:40px;align-items:center;padding-bottom:120px}
+.hero{padding-top:124px}
+.h-b{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:34px}
+.h-stats{padding-top:26px;border-top:1px solid rgba(255,255,255,.16);max-width:520px}
+.arch{position:relative;display:block;height:470px;margin-inline:20px 0}
+.ar-1,.ar-2{position:absolute;display:block;background:var(--img) center/cover var(--n2)}
+.ar-1{inset:0 0 0 70px;border-radius:220px 220px 26px 26px;box-shadow:0 34px 70px rgba(0,0,0,.4);transition:transform .6s var(--ease)}.arch:hover .ar-1{transform:translateY(-6px)}
+.ar-2{left:0;bottom:36px;width:190px;height:190px;border-radius:26px;border:6px solid #0a2540}
+.ar-c{position:absolute;right:-18px;bottom:46px;background:#fff;color:var(--ink);border-radius:18px;padding:14px 20px;display:grid;box-shadow:0 20px 44px rgba(0,0,0,.3);line-height:1.6}
+.ar-c small{color:var(--ink2);font-size:12.5px}.ar-c b{font:800 18px/1.4 "Noto Kufi Arabic",sans-serif;color:var(--n)}.ar-c i{font-style:normal;font-weight:700;color:var(--b);font-size:14.5px}
+@media (max-width:1050px){.hero-in{grid-template-columns:1fr}.arch{height:380px;max-width:520px;width:100%;margin:10px auto 0}}
+@media (max-width:640px){.hero{padding-top:104px}.hero-in{padding-bottom:190px;gap:26px}.arch{height:300px;margin:0}.ar-1{inset:0 0 0 40px;border-radius:150px 150px 22px 22px}.ar-2{width:120px;height:120px;bottom:22px}.ar-c{right:12px;bottom:18px;padding:10px 14px}.ar-c b{font-size:16px}.h-b{margin-bottom:24px}.h-b .btn{flex:1;padding:0 14px}}
