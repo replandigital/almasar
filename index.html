@@ -6,7 +6,10 @@
 <title>المسار الرائدة للتطوير العقاري | شقق وفلل للتمليك في جدة</title>
 <meta name="description" content="المسار الرائدة للتطوير العقاري: مشاريع سكنية فاخرة للتمليك في جدة والرياض ومكة، بضمانات تصل إلى 25 سنة وخدمات ما بعد البيع.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&family=Noto+Kufi+Arabic:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&family=Noto+Kufi+Arabic:wght@600;700;800&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&family=Noto+Kufi+Arabic:wght@600;700;800&display=swap"></noscript>
+<link rel="preload" as="image" fetchpriority="high" media="(max-width: 640px)" href="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=800&q=60">
+<link rel="preload" as="image" fetchpriority="high" media="(min-width: 641px)" href="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=1600&q=75">
 <link rel="stylesheet" href="assets/css/style.css?v=1">
 </head>
 <body>
@@ -41,7 +44,7 @@
   <div class="wrap hd-in">
     <a href="#top" class="logo" aria-label="المسار الرائدة للتطوير العقاري"><svg class="lg"><use href="#logo"/></svg><span><b>المسار الرائدة</b><small>للتطوير العقاري</small></span></a>
     <nav class="nav" id="nav"><a href="#top" class="is-on">الرئيسية</a><a href="#projects">مشاريعنا</a><a href="#finance">حاسبة التمويل</a><a href="#news">أخبار المسار</a><a href="#why">ضماناتنا</a><a href="#contact">تواصل معنا</a></nav>
-    <a class="call" id="callTop" href="#"><svg class="ic"><use href="#i-phone"/></svg><span dir="ltr">056 662 3171</span></a>
+    <a class="call" id="callTop" href="#" aria-label="اتصل بنا"><svg class="ic"><use href="#i-phone"/></svg><span dir="ltr">056 662 3171</span></a>
     <button class="ibtn burger" id="burger" aria-label="القائمة"><svg class="ic"><use href="#i-menu"/></svg></button>
   </div>
 </header>
@@ -142,6 +145,7 @@
 <aside class="sheet" id="sheet" role="dialog" aria-modal="true" aria-label="تفاصيل"></aside>
 <div class="toast" id="toast" role="status"></div>
 <script src="assets/js/data.js?v=1"></script>
-<script src="assets/js/app.js?v=1"></script>
+<script src="assets/js/app.js?v=20261223"></script>
+<script>document.querySelectorAll('#drawer,#kzCart,#kzMenu').forEach(d=>{const f=()=>{d.inert=d.getAttribute('aria-hidden')==='true'};f();new MutationObserver(f).observe(d,{attributes:true,attributeFilter:['aria-hidden']})});</script>
 </body>
 </html>
